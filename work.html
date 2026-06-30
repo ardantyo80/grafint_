@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Explore Grafint's portfolio — clean, modern websites built for brands, law firms, UMKM businesses, and professionals across various industries.">
+    <meta name="keywords" content="web design portfolio, web development projects, Grafint work, case studies, website examples, Indonesia web studio">
+    <meta name="author" content="Grafint">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Work — Grafint Portfolio">
+    <meta property="og:description" content="Explore our portfolio of clean, modern websites built for brands and professionals.">
+    <meta property="og:type" content="website">
+
+    <title>Work — Grafint Portfolio | Web Design &amp; Development Case Studies</title>
+    <link rel="canonical" href="https://grafint.com/work">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/icons/icos.png">
+    <link rel="apple-touch-icon" href="assets/icons/icos.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="Grafint Logo" class="logo-img">
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger" aria-label="Toggle navigation" role="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="work.html" class="active">Work</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="work-page">
+        <div class="container">
+            <div class="page-header">
+                <span class="section-tag">Portfolio</span>
+                <h1>All <span class="highlight">Projects</span></h1>
+                <p>A curated collection of websites built for clients across different industries.</p>
+            </div>
+
+            <div class="work-grid" id="workGrid">
+                <!-- Projects will be rendered by JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <!-- ========== MODAL ========== -->
+    <div class="modal" id="projectModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo-link">
+                        <img src="assets/images/logo.png" alt="Grafint Logo" class="footer-logo-img">
+                    </a>
+                    <p>Thoughtfully crafted digital experiences.</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="work.html">Work</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/grafint_/" target="_blank" rel="noopener" aria-label="Instagram" class="social-ig">
+        <i class="fab fa-instagram"></i>
+    </a>
+    <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-li">
+        <i class="fab fa-linkedin-in"></i>
+    </a>
+    <a href="https://discord.gg/jnrl" target="_blank" rel="noopener" aria-label="Discord" class="social-dc">
+        <i class="fab fa-discord"></i>
+    </a>
+    <a href="https://wa.me/6282248863846" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-wa">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Grafint — All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
